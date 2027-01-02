@@ -220,7 +220,7 @@ export default function HomePage() {
   </p>
 
   <h2 id="contact" style={{ marginTop: "2rem" }}>Contact Us</h2>
-  <p><strong>Names:</strong> Owner Nick Schultz; Amy Schultz</p>
+  <p><strong>Names:</strong> Owner Nick Schultz;</p>
   <p><strong>Address:</strong> 187 Center St, Danville, WV 25053</p>
   <p><strong>Email:</strong> <a href="mailto:nickamy010203@gmail.com">nickamy010203@gmail.com</a></p>
   <p><strong>Phone:</strong> <a href="tel:+16815380141">(681) 538-0141</a></p>
