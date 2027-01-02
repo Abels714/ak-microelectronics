@@ -212,6 +212,19 @@ export default function HomePage() {
             <div className="text-2xl font-bold text-blue-400">AK MicroElectronics</div>
           </div>
           <p className="text-gray-400 mb-4">© 2024 AK MicroElectronics. Professional electronics repair services.</p>
+          <section id="services" style={{ padding: "2rem 1rem", maxWidth: "800px", margin: "0 auto" }}>
+  <h2>Services &amp; Quotes</h2>
+  <p>
+    Pricing is determined on a case-by-case basis depending on the device and repair needed.
+    Call ahead of time for a quote or to make an appointment—walk-ins are welcome!
+  </p>
+
+  <h2 id="contact" style={{ marginTop: "2rem" }}>Contact Us</h2>
+  <p><strong>Names:</strong> Owner Nick Schultz; Amy Schultz</p>
+  <p><strong>Address:</strong> 187 Center St, Danville, WV 25053</p>
+  <p><strong>Email:</strong> <a href="mailto:nickamy010203@gmail.com">nickamy010203@gmail.com</a></p>
+  <p><strong>Phone:</strong> <a href="tel:+16815380141">(681) 538-0141</a></p>
+</section>
           <div className="flex justify-center space-x-6 text-sm text-gray-400">
             <a href="#" className="hover:text-white transition-colors">
               Services
