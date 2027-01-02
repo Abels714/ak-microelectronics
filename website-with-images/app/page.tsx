@@ -198,10 +198,12 @@ export default function HomePage() {
           <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
             Get a free diagnostic and quote today. Most repairs completed within 24 hours with a warranty.
           </p>
-          <Button size="lg" variant="secondary" className="group bg-white text-black hover:bg-gray-200">
-            Book Repair Now
-            <Wrench className="ml-2 h-4 w-4 transition-transform group-hover:rotate-12" />
-          </Button>
+          <Button asChild size="lg" variant="secondary" className="group bg-white text-black hover:bg-gray-200">
+  <a href="#contact">
+    Book Repair Now
+    <Wrench className="ml-2 h-4 w-4 transition-transform group-hover:rotate-12" />
+  </a>
+</Button>  
         </div>
       </section>
 
