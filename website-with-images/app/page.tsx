@@ -338,6 +338,9 @@ export default function HomePage() {
   <div id="contact" className="bg-gradient-to-r from-blue-600/15 to-purple-600/15 border border-gray-700 rounded-xl p-6 text-center max-w-2xl mx-auto">
     <h2 className="text-2xl font-bold text-white mb-4">Contact Us</h2>
     <p className="text-gray-300 mb-2">
+  <strong className="text-white">Owner/Technician:</strong> Nick Schultz
+</p>
+    <p className="text-gray-300 mb-2">
       <strong className="text-white">Located At:</strong> On Route 17 at 187 Center St. Danville, WV 25053
     </p>
     <p className="text-gray-300 mb-2">
